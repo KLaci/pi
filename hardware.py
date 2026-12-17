@@ -47,7 +47,7 @@ class PygamePlayer:
     """Plays through the USB speaker via pygame. Initialises lazily so a missing
     speaker at boot does not take the whole process down."""
 
-    def __init__(self, volume=0.6):
+    def __init__(self, volume=1.0):
         self.volume = volume
         self.ready = False
 
